@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Movies </title>
+    <link href="estilinho.css" type="text/css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend+Tera:wght@100..900&display=swap" rel="stylesheet">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@365&family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Average+Sans&display=swap" rel="stylesheet">
+  
+</head>
+<body>
+<section class="banner">
+    <div class="slides">
+
+    
+
+    <div class="slide active">
+      <img src="img/lalaland.jpeg">
+   
+      <div class="card">
+        <img src="img/lala2-removebg-preview.png">
+        <a href="filmes/lalaland.html" target="_blank" class="botaobanner">
+                 <p class="text"> Ver Filme </p>
+                </a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="img/monnnn.jpeg">
+      <div class="card">
+        <img src="img/monnnome.jpeg">
+         <a href="filmes/moonlight.html" target="_blank" class="botaobanner">
+                 <p class="text"> Ver Filme </p>
+                </a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="img/coralinona.jpeg">
+      <div class="card">
+
+
+        <img src="img/cor-removebg-preview.png">
+         <a href="filmes/coraline.html" target="_blank" class="botaobanner">
+                 <p class="text"> Ver Filme </p>
+                </a>
+      </div>
+    </div>
+    </div>
+
+</section>
+<section class="nav">
+   
+      <h1 class="logo"><span>M</span>ovies</h1>
+
+  
+  <div class="tud">
+    <a href="#filmes" id="gguia">
+      Filmes em Cartaz
+    </a>
+
+   <button class="animated-button">
+    <a href="login.html" >
+      <span>Login</span>
+      <span></span>
+    </a>
+</button>
+</section>
+
+<section class="filmitos">
+<div class="container-filmes" id="filmes">
+     <p>Filmes em Cartaz</p>
+  <!-- FAIXA DE CIMA -->
+  <div class="faixa-filmes">
+    <div class="cardfilmes">
+         <a href="filmes/lalaland.html" target="_parent" class="botao2">
+                 <img src="img/lala.jpeg">
+                </a>
+      <span>La La Land</span>
+    </div>
+
+    <div class="cardfilmes">
+      <a href="filmes/harry.html" target="_parent" class="botao2">
+                 <img src="img/harry.jpeg">
+                </a>
+      <span>Harry Potter</span>
+    </div>
+
+    <div class="cardfilmes">
+     <a href="filmes/castelo.html" target="_parent" class="botao2">
+                 <img src="img/movingcastel.jpeg">
+                </a>
+      <span>O Castelo Animado</span>
+    </div>
+
+    <div class="cardfilmes">
+      <a href="filmes/moonlight.html" target="_parent" class="botao2">
+                <img src="img/moon.jpeg">
+                </a>
+      <span>Moonlight</span>
+    </div>
+
+    <div class="cardfilmes">
+       <a href="filmes/soul.html" target="_parent" class="botao2">
+                <img src="img/soul.jpeg">
+                </a>
+      <span>Soul</span>
+    </div>
+  </div>
+
+  <!-- FAIXA DE BAIXO -->
+  <div class="faixa-filmes">
+    <div class="cardfilmes">
+    <a href="filmes/coraline.html" target="_parent" class="botao2">
+                 <img src="img/coraline.jpeg">
+                </a>
+      <span>Coraline</span>
+    </div>
+
+    <div class="cardfilmes">
+            <a href="filmes/venom.html" target="_parent" class="botao2">
+                 <img src="img/veoumus.jpeg">
+            </a>
+      <span>Venom</span>
+    </div>
+
+    <div class="cardfilmes">
+          <a href="filmes/blue.html" target="_parent" class="botao2">
+                 <img src="img/blue.jpeg">
+            </a>
+      <span>Perfect Blue</span>
+    </div>
+        
+    <div class="cardfilmes">
+      <a href="filmes/homiranha.html" target="_parent" class="botao2">
+                 <img src="img/homiranha.jpeg">
+            </a>
+      <span>Homem Aranha: Sem volta para casa</span>
+    </div>
+
+    <div class="cardfilmes">
+       <a href="filmes/500.html" target="_parent" class="botao2">
+                 <img src="img/500.jpeg">
+            </a>
+      <span>(500) Dias com ela</span>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<script>
+ 
+
+const slides = document.querySelectorAll(".slide");
+let index = 0;
+
+function trocarSlide() {
+  slides[index].classList.remove("active");
+  index = (index + 1) % slides.length;
+  slides[index].classList.add("active");
+}
+
+setInterval(trocarSlide, 4000);
+
+</script>
+
+</body>
+</html>

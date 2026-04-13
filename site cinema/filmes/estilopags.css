@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  background-color: black;
+  height: 130vh;
+}
+/*---------NAV-----------*/
+  .nav {
+      display: flex;
+      padding: 0 20px;
+      z-index: 100;
+      align-items: center;
+      justify-content: space-between;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      height: 4rem;
+      box-sizing: border-box;
+      background: linear-gradient(
+        to right,
+        rgba(0, 0, 26, 0.767) 0%,   
+        rgba(0, 0, 0, 0.11) 50%,   
+        rgba(0, 2, 22, 0.767) 100% 
+      );
+      backdrop-filter: blur(2px);
+      -webkit-backdrop-filter: blur(2px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      text-decoration: none;
+    }
+    .nav a{
+      text-decoration: none;
+    }
+    .logo span {
+      color:rgb(0, 0, 150);
+    }
+    .logo {
+      text-decoration: none;
+    color:rgb(242, 242, 255);
+      font-family: "Lexend Tera", sans-serif;
+      font-optical-sizing: auto;
+      font-weight: 200;
+      font-style: normal;
+    margin-left: 1%;
+    font-size: 250%;
+     filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.534));
+}
+
+
+/*--------BANNER-----------*/
+        .banner {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            
+        }
+        .banner-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+
+            background: linear-gradient(
+                to bottom,
+                rgba(0, 0, 0, 0.301) 10%,  
+                rgba(0, 0, 0, 0.6) 70%, 
+                #000 100%               
+            );
+        }
+        .conteudo {
+            filter: drop-shadow(0 0 10px rgb(0, 0, 0));
+            position: absolute;
+            color: white;
+            width: 70%;
+            height: 55%;
+            padding-inline:3% ;
+            padding-top:1% ;
+            background: rgba(255, 255, 255, 0.048); 
+            backdrop-filter: blur(2px); 
+            -webkit-backdrop-filter: blur(2px); 
+            border-radius: 10px;
+            bottom: -45%;
+            color: white;
+            left: 50%;
+            right: 50%;
+            transform: translate(-50%, -50%);
+            
+        }
+        .nome h1 {
+          font-family: "Darker Grotesque", sans-serif;
+          font-optical-sizing: auto;
+          font-weight: 380;
+          font-style: normal;
+          font-size: 180%;
+        }
+        
+        .descricao img {
+            width: 20%;
+            border-radius: 5%;
+        }
+        .descricao {
+          margin-top: 2%;
+          display: flex;
+          gap:4%;
+        }
+        .textin {
+          text-align: justify;
+        }
+        .caracteristicas img {
+          align-items: center;
+          width: 5%;
+
+        }
+
+        .caracteristicas{
+          display: flex;
+          align-items: center;
+          gap: 10%;
+          margin-bottom: 1.5%;
+        }
+        .descricao p, pre {
+          font-family: "Karla", sans-serif;
+          font-optical-sizing: auto;
+          font-weight: 330;
+          font-style: normal;
+        }
+        .tudo2 {
+          display: flex;
+          gap: 10%;
+        }
+
+       /*-------BOTOES-----*/
+            .traileringresso {
+              display: flex;
+              justify-content: center;
+              gap: 5%;
+            }
+            a.botao2 {
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              padding: 10px 10px;
+              gap: 15px;
+              background-color: #007ACC;
+              outline: 3px #007ACC solid;
+              outline-offset: -3px;
+              border-radius: 5px;
+              border: none;
+              cursor: pointer;
+              transition: 400ms;
+              margin-top: 5%;
+              text-decoration: none;
+              width: 30%;
+            }
+
+            a.botao2 .text {
+              color: white;
+              font-weight: 700;
+              font-size: 1em;
+              transition: 400ms;
+              text-align: center;
+              text-decoration: none;
+            }
+
+            a.botao2:hover {
+              background-color: transparent;
+            }
+            a.botao2:hover .text {
+              color: #007ACC;
+            }
+            a.botao1 {
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              padding: 10px 10px;
+              gap: 15px;
+              background-color: transparent;
+              outline: 3px #007ACC solid;
+              outline-offset: -3px;
+              border-radius: 5px;
+              border: none;
+              cursor: pointer;
+              transition: 400ms;
+              margin-top: 5%;
+              text-decoration: none;
+              width: 30%;
+            }
+
+            a.botao1 .text {
+              color: #007ACC;
+              font-weight: 700;
+              font-size: 1em;
+              transition: 400ms;
+              text-align: center;
+              text-decoration: none;
+            }
+
+            a.botao1:hover {
+              background-color:   #007ACC;
+            }
+            a.botao1:hover .text {
+              color: #f1f1f1;
+            }
